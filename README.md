@@ -1,5 +1,5 @@
 # Quick Teleport
-![Quick Teleport](banner.jpg)
+
 
 **Save a spot in GTA 6 and jump back to it with one button, car and all.** You arrive stopped and facing the same way, ready for another try. Made for drift runs and stunts.
 
